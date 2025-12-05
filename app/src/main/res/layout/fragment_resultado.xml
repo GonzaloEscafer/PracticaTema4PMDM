@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background2"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:scaleY="1.1"
+    android:visibility="visible"
+    tools:context=".FragmentResultado">
+
+
+    <ImageView
+        android:id="@+id/imgResultado"
+        android:layout_width="500dp"
+        android:layout_height="423dp"
+        android:layout_marginBottom="20dp"
+        android:scaleType="centerInside"
+        tools:src="@drawable/elfo_arquero_hombre" />
+
+    <TextView
+        android:id="@+id/txtNombreResultado"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="14dp"
+        android:text="@string/txtNombreResultado"
+        android:textColor="#F2CB88"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txtVida"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="@string/txtVida"
+        android:textColor="#F4CD89"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/txtMagia"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="@string/txtMagia"
+        android:textColor="#EBBC79"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/txtFuerza"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="@string/txtFuerza"
+        android:textColor="#EFC886"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/txtVelocidad"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="@string/txtVelocidad"
+        android:textColor="#EEB470"
+        android:textSize="18sp" />
+
+    <Button
+        android:id="@+id/btnVolver"
+        android:layout_width="match_parent"
+        android:layout_height="62dp"
+        android:backgroundTint="#D78F54"
+        android:text="@string/btnVolver" />
+
+
+</LinearLayout>

@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">My Avatar</string>
+    <string name="txtTitulo">My Avatar</string>
+    <string name="hintNombre">Escribe aquí el nombre de tu avatar</string>
+    <string name="txtComenzar">Comenzar</string>
+    <string name="txtNombre">Elija su nombre</string>
+    <string name="txtSexo">Elija su sexo</string>
+    <string name="txtRaza">Elija su raza</string>
+    <string name="txtProfesiones">Elija su profesión</string>
+    <string name="btnAceptar">Aceptar</string>
+    <string name="btnCancelar">Cancelar</string>
+
+    <string name="txtNombreResultado">Nombre:</string>
+    <string name="txtVida">Vida:</string>
+    <string name="txtMagia">Magia:</string>
+    <string name="txtFuerza">Fuerza:</string>
+    <string name="txtVelocidad">Velocidad:</string>
+
+
+    <string name="errorNombre">Introduce tu nombre</string>
+    <string name="tituloDialogoNombre">Nombre</string>
+
+    <string name="errorSexo">Elige un sexo</string>
+    <string name="tituloDialogoSexo">Sexo</string>
+
+    <string name="errorRaza">Elige una raza</string>
+    <string name="tituloDialogoRaza">Raza</string>
+
+    <string name="errorProfesion">Elige una profesión</string>
+    <string name="tituloDialogoProfesion">Profesión</string>
+
+    <string name="btnVolver">Empezar de nuevo</string>
+
+    <string-array name="opcionesProfesion">
+        <item>Arquero</item>
+        <item>Guerrero</item>
+        <item>Mago</item>
+        <item>Herrero</item>
+        <item>Minero</item>
+    </string-array>
+
+    <string-array name="opcionesRaza">
+        <item>Elfo</item>
+        <item>Enano</item>
+        <item>Hobbit</item>
+        <item>Humano</item>
+    </string-array>
+
+    <string-array name="opcionesSexo">
+        <item>Hombre</item>
+        <item>Mujer</item>
+    </string-array>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>
